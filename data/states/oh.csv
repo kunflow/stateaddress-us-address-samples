@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+47 E Gay St,Columbus,OH,43215,39.96371,-82.99947,America/New_York,614|380,true,74087,2024
+1150 W 3rd St,Cleveland,OH,44113,41.50236,-81.69883,America/New_York,216,true,71941,2024
+1005 Walnut St,Cincinnati,OH,45202,39.10657,-84.51274,America/New_York,513|283,true,95633,2024
+53 E Gay St,Columbus,OH,43215,39.96373,-82.99934,America/New_York,614|380,true,74087,2024
+310 W Lakeside Ave,Cleveland,OH,44113,41.502,-81.69865,America/New_York,216,true,71941,2024

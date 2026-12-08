@@ -1,0 +1,1503 @@
+{
+  "source": "https://stateaddress.com",
+  "generated_from": "OpenStreetMap address points matched with U.S. Census Bureau Geocoder (Public_AR_Current)",
+  "acs_source": "U.S. Census Bureau ACS 5-year estimates, Table B19013 (2024 release)",
+  "full_site_coverage": {
+    "states": 19,
+    "zip_codes": 74,
+    "addresses": 760
+  },
+  "sample_coverage": {
+    "states": 19,
+    "per_state": 5,
+    "total_records": 95
+  },
+  "records": [
+    {
+      "street": "120 E 6th Ave",
+      "city": "Anchorage",
+      "state": "AK",
+      "zip": "99501",
+      "lat": 61.21652,
+      "lng": -149.88279,
+      "timezone": "America/Anchorage",
+      "area_codes": [
+        "907"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 70891,
+      "acs_year": 2024
+    },
+    {
+      "street": "603 Lacey St",
+      "city": "Fairbanks",
+      "state": "AK",
+      "zip": "99701",
+      "lat": 64.84142,
+      "lng": -147.71622,
+      "timezone": "America/Anchorage",
+      "area_codes": [
+        "907"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 75668,
+      "acs_year": 2024
+    },
+    {
+      "street": "213 7th St",
+      "city": "Juneau",
+      "state": "AK",
+      "zip": "99801",
+      "lat": 58.3035,
+      "lng": -134.41173,
+      "timezone": "America/Juneau",
+      "area_codes": [
+        "907"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 102217,
+      "acs_year": 2024
+    },
+    {
+      "street": "801 B St",
+      "city": "Anchorage",
+      "state": "AK",
+      "zip": "99501",
+      "lat": 61.21455,
+      "lng": -149.88519,
+      "timezone": "America/Anchorage",
+      "area_codes": [
+        "907"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 70891,
+      "acs_year": 2024
+    },
+    {
+      "street": "901 Cushman St",
+      "city": "Fairbanks",
+      "state": "AK",
+      "zip": "99701",
+      "lat": 64.83948,
+      "lng": -147.71933,
+      "timezone": "America/Anchorage",
+      "area_codes": [
+        "907"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 75668,
+      "acs_year": 2024
+    },
+    {
+      "street": "208 E Monroe St",
+      "city": "Phoenix",
+      "state": "AZ",
+      "zip": "85004",
+      "lat": 33.45043,
+      "lng": -112.07111,
+      "timezone": "America/Phoenix",
+      "area_codes": [
+        "602",
+        "480",
+        "623"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 73750,
+      "acs_year": 2024
+    },
+    {
+      "street": "777 S College Ave",
+      "city": "Tempe",
+      "state": "AZ",
+      "zip": "85281",
+      "lat": 33.42228,
+      "lng": -111.93488,
+      "timezone": "America/Phoenix",
+      "area_codes": [
+        "480"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 64538,
+      "acs_year": 2024
+    },
+    {
+      "street": "150 N Stone Ave",
+      "city": "Tucson",
+      "state": "AZ",
+      "zip": "85701",
+      "lat": 32.22358,
+      "lng": -110.97143,
+      "timezone": "America/Phoenix",
+      "area_codes": [
+        "520"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 51794,
+      "acs_year": 2024
+    },
+    {
+      "street": "125 E Adams St",
+      "city": "Phoenix",
+      "state": "AZ",
+      "zip": "85004",
+      "lat": 33.44927,
+      "lng": -112.07219,
+      "timezone": "America/Phoenix",
+      "area_codes": [
+        "602",
+        "480",
+        "623"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 73750,
+      "acs_year": 2024
+    },
+    {
+      "street": "502 S College Ave",
+      "city": "Tempe",
+      "state": "AZ",
+      "zip": "85281",
+      "lat": 33.42535,
+      "lng": -111.93503,
+      "timezone": "America/Phoenix",
+      "area_codes": [
+        "480"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 64538,
+      "acs_year": 2024
+    },
+    {
+      "street": "254 S Broadway",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90012",
+      "lat": 34.05158,
+      "lng": -118.24736,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "213",
+        "323"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 66860,
+      "acs_year": 2024
+    },
+    {
+      "street": "400 S Main St",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90013",
+      "lat": 34.04804,
+      "lng": -118.24718,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "213",
+        "323"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 36948,
+      "acs_year": 2024
+    },
+    {
+      "street": "350 S Grand Ave",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90071",
+      "lat": 34.05213,
+      "lng": -118.25195,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "213",
+        "323"
+      ],
+      "acs_has_income": false,
+      "acs_median_income": null,
+      "acs_year": 2024
+    },
+    {
+      "street": "725 4th Ave",
+      "city": "San Diego",
+      "state": "CA",
+      "zip": "92101",
+      "lat": 32.71284,
+      "lng": -117.161,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "619",
+        "858"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 91566,
+      "acs_year": 2024
+    },
+    {
+      "street": "500 Golden Gate Ave",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94102",
+      "lat": 37.78128,
+      "lng": -122.41889,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "415",
+        "628"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 60431,
+      "acs_year": 2024
+    },
+    {
+      "street": "47 E Cleveland Ave",
+      "city": "Newark",
+      "state": "DE",
+      "zip": "19711",
+      "lat": 39.68595,
+      "lng": -75.75235,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "302"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 95403,
+      "acs_year": 2024
+    },
+    {
+      "street": "148 Academy St",
+      "city": "Newark",
+      "state": "DE",
+      "zip": "19716",
+      "lat": 39.68009,
+      "lng": -75.74974,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "302"
+      ],
+      "acs_has_income": false,
+      "acs_median_income": null,
+      "acs_year": 2024
+    },
+    {
+      "street": "406 Federal St",
+      "city": "Dover",
+      "state": "DE",
+      "zip": "19901",
+      "lat": 39.15739,
+      "lng": -75.52235,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "302"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 66388,
+      "acs_year": 2024
+    },
+    {
+      "street": "115 W Loockerman St",
+      "city": "Dover",
+      "state": "DE",
+      "zip": "19904",
+      "lat": 39.15788,
+      "lng": -75.52596,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "302"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 66908,
+      "acs_year": 2024
+    },
+    {
+      "street": "55 E Cleveland Ave",
+      "city": "Newark",
+      "state": "DE",
+      "zip": "19711",
+      "lat": 39.68599,
+      "lng": -75.752,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "302"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 95403,
+      "acs_year": 2024
+    },
+    {
+      "street": "101 E Central Blvd",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32801",
+      "lat": 28.54221,
+      "lng": -81.3774,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "407",
+        "689"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 80871,
+      "acs_year": 2024
+    },
+    {
+      "street": "29 SW 8th Ave",
+      "city": "Miami",
+      "state": "FL",
+      "zip": "33130",
+      "lat": 25.77341,
+      "lng": -80.20763,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "305",
+        "786"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 61009,
+      "acs_year": 2024
+    },
+    {
+      "street": "799 Brickell Plz",
+      "city": "Miami",
+      "state": "FL",
+      "zip": "33131",
+      "lat": 25.76647,
+      "lng": -80.19195,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "305",
+        "786"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 144138,
+      "acs_year": 2024
+    },
+    {
+      "street": "306 Jackson St",
+      "city": "Tampa",
+      "state": "FL",
+      "zip": "33602",
+      "lat": 27.94701,
+      "lng": -82.45752,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "813",
+        "656"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 97320,
+      "acs_year": 2024
+    },
+    {
+      "street": "151 E Washington St",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32801",
+      "lat": 28.54366,
+      "lng": -81.37644,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "407",
+        "689"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 80871,
+      "acs_year": 2024
+    },
+    {
+      "street": "16 Sycamore Sq",
+      "city": "Decatur",
+      "state": "GA",
+      "zip": "30030",
+      "lat": 33.77443,
+      "lng": -84.29103,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "404",
+        "470"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 126830,
+      "acs_year": 2024
+    },
+    {
+      "street": "54 Ellis St NE",
+      "city": "Atlanta",
+      "state": "GA",
+      "zip": "30303",
+      "lat": 33.75846,
+      "lng": -84.38508,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "404",
+        "470"
+      ],
+      "acs_has_income": false,
+      "acs_median_income": null,
+      "acs_year": 2024
+    },
+    {
+      "street": "104 W Broughton St",
+      "city": "Savannah",
+      "state": "GA",
+      "zip": "31401",
+      "lat": 32.07934,
+      "lng": -81.09312,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "912"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 52509,
+      "acs_year": 2024
+    },
+    {
+      "street": "21 Sycamore Sq",
+      "city": "Decatur",
+      "state": "GA",
+      "zip": "30030",
+      "lat": 33.77418,
+      "lng": -84.29089,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "404",
+        "470"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 126830,
+      "acs_year": 2024
+    },
+    {
+      "street": "215 Courtland St NE",
+      "city": "Atlanta",
+      "state": "GA",
+      "zip": "30303",
+      "lat": 33.76015,
+      "lng": -84.38412,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "404",
+        "470"
+      ],
+      "acs_has_income": false,
+      "acs_median_income": null,
+      "acs_year": 2024
+    },
+    {
+      "street": "491 N 15th St",
+      "city": "Boise",
+      "state": "ID",
+      "zip": "83702",
+      "lat": 43.62279,
+      "lng": -116.20894,
+      "timezone": "America/Boise",
+      "area_codes": [
+        "208",
+        "986"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 85733,
+      "acs_year": 2024
+    },
+    {
+      "street": "1008 W Franklin St",
+      "city": "Boise",
+      "state": "ID",
+      "zip": "83702",
+      "lat": 43.62153,
+      "lng": -116.20153,
+      "timezone": "America/Boise",
+      "area_codes": [
+        "208",
+        "986"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 85733,
+      "acs_year": 2024
+    },
+    {
+      "street": "103 N 8th St",
+      "city": "Boise",
+      "state": "ID",
+      "zip": "83702",
+      "lat": 43.61572,
+      "lng": -116.20349,
+      "timezone": "America/Boise",
+      "area_codes": [
+        "208",
+        "986"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 85733,
+      "acs_year": 2024
+    },
+    {
+      "street": "482 N 15th St",
+      "city": "Boise",
+      "state": "ID",
+      "zip": "83702",
+      "lat": 43.62267,
+      "lng": -116.20886,
+      "timezone": "America/Boise",
+      "area_codes": [
+        "208",
+        "986"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 85733,
+      "acs_year": 2024
+    },
+    {
+      "street": "1014 W Franklin St",
+      "city": "Boise",
+      "state": "ID",
+      "zip": "83702",
+      "lat": 43.62156,
+      "lng": -116.20159,
+      "timezone": "America/Boise",
+      "area_codes": [
+        "208",
+        "986"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 85733,
+      "acs_year": 2024
+    },
+    {
+      "street": "703 Church St",
+      "city": "Evanston",
+      "state": "IL",
+      "zip": "60201",
+      "lat": 42.04823,
+      "lng": -87.68094,
+      "timezone": "America/Chicago",
+      "area_codes": [
+        "847",
+        "224"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 90545,
+      "acs_year": 2024
+    },
+    {
+      "street": "47 Chicago Ave",
+      "city": "Naperville",
+      "state": "IL",
+      "zip": "60540",
+      "lat": 41.77158,
+      "lng": -88.14777,
+      "timezone": "America/Chicago",
+      "area_codes": [
+        "630",
+        "331"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 157102,
+      "acs_year": 2024
+    },
+    {
+      "street": "176 N Franklin St",
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "60606",
+      "lat": 41.88527,
+      "lng": -87.63546,
+      "timezone": "America/Chicago",
+      "area_codes": [
+        "312",
+        "872"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 128609,
+      "acs_year": 2024
+    },
+    {
+      "street": "401 Michigan Ave",
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "60611",
+      "lat": 41.88978,
+      "lng": -87.62398,
+      "timezone": "America/Chicago",
+      "area_codes": [
+        "312",
+        "872"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 125675,
+      "acs_year": 2024
+    },
+    {
+      "street": "350 W Wolf Point Plz",
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "60654",
+      "lat": 41.88806,
+      "lng": -87.63736,
+      "timezone": "America/Chicago",
+      "area_codes": [
+        "312",
+        "872"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 147357,
+      "acs_year": 2024
+    },
+    {
+      "street": "611 N 31st St",
+      "city": "Billings",
+      "state": "MT",
+      "zip": "59101",
+      "lat": 45.78477,
+      "lng": -108.51375,
+      "timezone": "America/Denver",
+      "area_codes": [
+        "406"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 58598,
+      "acs_year": 2024
+    },
+    {
+      "street": "421 W Mendenhall St",
+      "city": "Bozeman",
+      "state": "MT",
+      "zip": "59715",
+      "lat": 45.68036,
+      "lng": -111.04284,
+      "timezone": "America/Denver",
+      "area_codes": [
+        "406"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 88407,
+      "acs_year": 2024
+    },
+    {
+      "street": "111 N Higgins Ave",
+      "city": "Missoula",
+      "state": "MT",
+      "zip": "59802",
+      "lat": 46.87027,
+      "lng": -113.99525,
+      "timezone": "America/Denver",
+      "area_codes": [
+        "406"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 67736,
+      "acs_year": 2024
+    },
+    {
+      "street": "3 Grand Ave",
+      "city": "Billings",
+      "state": "MT",
+      "zip": "59101",
+      "lat": 45.78411,
+      "lng": -108.51584,
+      "timezone": "America/Denver",
+      "area_codes": [
+        "406"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 58598,
+      "acs_year": 2024
+    },
+    {
+      "street": "420 W Mendenhall St",
+      "city": "Bozeman",
+      "state": "MT",
+      "zip": "59715",
+      "lat": 45.68024,
+      "lng": -111.04284,
+      "timezone": "America/Denver",
+      "area_codes": [
+        "406"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 88407,
+      "acs_year": 2024
+    },
+    {
+      "street": "214 E Martin St",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27601",
+      "lat": 35.77675,
+      "lng": -78.63612,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "919",
+        "984"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 71350,
+      "acs_year": 2024
+    },
+    {
+      "street": "201 Foster St",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27701",
+      "lat": 35.99701,
+      "lng": -78.90176,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "919",
+        "984"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 69740,
+      "acs_year": 2024
+    },
+    {
+      "street": "210 E Trade St",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28202",
+      "lat": 35.22608,
+      "lng": -80.84188,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "704",
+        "980"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 105889,
+      "acs_year": 2024
+    },
+    {
+      "street": "201 S College St",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28244",
+      "lat": 35.22539,
+      "lng": -80.8431,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "704",
+        "980"
+      ],
+      "acs_has_income": false,
+      "acs_median_income": null,
+      "acs_year": 2024
+    },
+    {
+      "street": "127 N Tryon St",
+      "city": "Charlotte",
+      "state": "NC",
+      "zip": "28246",
+      "lat": 35.22747,
+      "lng": -80.8428,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "704",
+        "980"
+      ],
+      "acs_has_income": false,
+      "acs_median_income": null,
+      "acs_year": 2024
+    },
+    {
+      "street": "20 Bridge St",
+      "city": "Manchester",
+      "state": "NH",
+      "zip": "03101",
+      "lat": 42.99498,
+      "lng": -71.46177,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "603"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 84434,
+      "acs_year": 2024
+    },
+    {
+      "street": "444 Union St",
+      "city": "Manchester",
+      "state": "NH",
+      "zip": "03103",
+      "lat": 42.98841,
+      "lng": -71.45748,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "603"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 73540,
+      "acs_year": 2024
+    },
+    {
+      "street": "92 Walnut St",
+      "city": "Manchester",
+      "state": "NH",
+      "zip": "03104",
+      "lat": 42.99524,
+      "lng": -71.45675,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "603"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 88897,
+      "acs_year": 2024
+    },
+    {
+      "street": "1228 Elm St",
+      "city": "Manchester",
+      "state": "NH",
+      "zip": "03101",
+      "lat": 42.99569,
+      "lng": -71.46351,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "603"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 84434,
+      "acs_year": 2024
+    },
+    {
+      "street": "259 Manchester St",
+      "city": "Manchester",
+      "state": "NH",
+      "zip": "03103",
+      "lat": 42.99015,
+      "lng": -71.45657,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "603"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 73540,
+      "acs_year": 2024
+    },
+    {
+      "street": "227 Don Gaspar Ave",
+      "city": "Santa Fe",
+      "state": "NM",
+      "zip": "87501",
+      "lat": 35.68545,
+      "lng": -105.93997,
+      "timezone": "America/Denver",
+      "area_codes": [
+        "505"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 79603,
+      "acs_year": 2024
+    },
+    {
+      "street": "534 N San Pedro St",
+      "city": "Las Cruces",
+      "state": "NM",
+      "zip": "88001",
+      "lat": 32.31375,
+      "lng": -106.77632,
+      "timezone": "America/Denver",
+      "area_codes": [
+        "575"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 33087,
+      "acs_year": 2024
+    },
+    {
+      "street": "100 Catron St",
+      "city": "Santa Fe",
+      "state": "NM",
+      "zip": "87501",
+      "lat": 35.69109,
+      "lng": -105.94054,
+      "timezone": "America/Denver",
+      "area_codes": [
+        "505"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 79603,
+      "acs_year": 2024
+    },
+    {
+      "street": "210 Don Gaspar Ave",
+      "city": "Santa Fe",
+      "state": "NM",
+      "zip": "87501",
+      "lat": 35.68635,
+      "lng": -105.93983,
+      "timezone": "America/Denver",
+      "area_codes": [
+        "505"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 79603,
+      "acs_year": 2024
+    },
+    {
+      "street": "122 Grant Ave",
+      "city": "Santa Fe",
+      "state": "NM",
+      "zip": "87501",
+      "lat": 35.68849,
+      "lng": -105.94067,
+      "timezone": "America/Denver",
+      "area_codes": [
+        "505"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 79603,
+      "acs_year": 2024
+    },
+    {
+      "street": "15 S Gibson Rd",
+      "city": "Henderson",
+      "state": "NV",
+      "zip": "89012",
+      "lat": 36.03099,
+      "lng": -115.02956,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "702",
+        "725"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 98053,
+      "acs_year": 2024
+    },
+    {
+      "street": "149 N Gibson Rd",
+      "city": "Henderson",
+      "state": "NV",
+      "zip": "89014",
+      "lat": 36.03801,
+      "lng": -115.02943,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "702",
+        "725"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 73284,
+      "acs_year": 2024
+    },
+    {
+      "street": "110 Corporate Park Dr",
+      "city": "Henderson",
+      "state": "NV",
+      "zip": "89074",
+      "lat": 36.03617,
+      "lng": -115.03444,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "702",
+        "725"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 87407,
+      "acs_year": 2024
+    },
+    {
+      "street": "25 Fremont St",
+      "city": "Las Vegas",
+      "state": "NV",
+      "zip": "89101",
+      "lat": 36.16924,
+      "lng": -115.14079,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "702",
+        "725"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 39459,
+      "acs_year": 2024
+    },
+    {
+      "street": "361 Symphony Park Ave",
+      "city": "Las Vegas",
+      "state": "NV",
+      "zip": "89106",
+      "lat": 36.1693,
+      "lng": -115.15197,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "702",
+        "725"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 42007,
+      "acs_year": 2024
+    },
+    {
+      "street": "122 Prince St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10012",
+      "lat": 40.72522,
+      "lng": -73.99992,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "212",
+        "646",
+        "917"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 137106,
+      "acs_year": 2024
+    },
+    {
+      "street": "145 6th Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10013",
+      "lat": 40.72558,
+      "lng": -74.00408,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "212",
+        "646",
+        "917"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 161154,
+      "acs_year": 2024
+    },
+    {
+      "street": "85 Pierrepont St",
+      "city": "Brooklyn",
+      "state": "NY",
+      "zip": "11201",
+      "lat": 40.69561,
+      "lng": -73.9943,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "718",
+        "347",
+        "929"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 173136,
+      "acs_year": 2024
+    },
+    {
+      "street": "155 W Huron St",
+      "city": "Buffalo",
+      "state": "NY",
+      "zip": "14201",
+      "lat": 42.88976,
+      "lng": -78.87946,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "716"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 40512,
+      "acs_year": 2024
+    },
+    {
+      "street": "47 W Chippewa St",
+      "city": "Buffalo",
+      "state": "NY",
+      "zip": "14202",
+      "lat": 42.89045,
+      "lng": -78.8747,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "716"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 56528,
+      "acs_year": 2024
+    },
+    {
+      "street": "47 E Gay St",
+      "city": "Columbus",
+      "state": "OH",
+      "zip": "43215",
+      "lat": 39.96371,
+      "lng": -82.99947,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "614",
+        "380"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 74087,
+      "acs_year": 2024
+    },
+    {
+      "street": "1150 W 3rd St",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44113",
+      "lat": 41.50236,
+      "lng": -81.69883,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "216"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 71941,
+      "acs_year": 2024
+    },
+    {
+      "street": "1005 Walnut St",
+      "city": "Cincinnati",
+      "state": "OH",
+      "zip": "45202",
+      "lat": 39.10657,
+      "lng": -84.51274,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "513",
+        "283"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 95633,
+      "acs_year": 2024
+    },
+    {
+      "street": "53 E Gay St",
+      "city": "Columbus",
+      "state": "OH",
+      "zip": "43215",
+      "lat": 39.96373,
+      "lng": -82.99934,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "614",
+        "380"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 74087,
+      "acs_year": 2024
+    },
+    {
+      "street": "310 W Lakeside Ave",
+      "city": "Cleveland",
+      "state": "OH",
+      "zip": "44113",
+      "lat": 41.502,
+      "lng": -81.69865,
+      "timezone": "America/New_York",
+      "area_codes": [
+        "216"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 71941,
+      "acs_year": 2024
+    },
+    {
+      "street": "320 SW Washington St",
+      "city": "Portland",
+      "state": "OR",
+      "zip": "97204",
+      "lat": 45.5196,
+      "lng": -122.6751,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "503",
+        "971"
+      ],
+      "acs_has_income": false,
+      "acs_median_income": null,
+      "acs_year": 2024
+    },
+    {
+      "street": "927 SW Oak St",
+      "city": "Portland",
+      "state": "OR",
+      "zip": "97205",
+      "lat": 45.52266,
+      "lng": -122.68035,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "503",
+        "971"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 57288,
+      "acs_year": 2024
+    },
+    {
+      "street": "30 NW 10th Ave",
+      "city": "Portland",
+      "state": "OR",
+      "zip": "97209",
+      "lat": 45.52321,
+      "lng": -122.68105,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "503",
+        "971"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 80301,
+      "acs_year": 2024
+    },
+    {
+      "street": "311 SW Washington St",
+      "city": "Portland",
+      "state": "OR",
+      "zip": "97204",
+      "lat": 45.51968,
+      "lng": -122.67495,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "503",
+        "971"
+      ],
+      "acs_has_income": false,
+      "acs_median_income": null,
+      "acs_year": 2024
+    },
+    {
+      "street": "711 SW 10th Ave",
+      "city": "Portland",
+      "state": "OR",
+      "zip": "97205",
+      "lat": 45.5199,
+      "lng": -122.68225,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "503",
+        "971"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 57288,
+      "acs_year": 2024
+    },
+    {
+      "street": "1555 Elm St",
+      "city": "Dallas",
+      "state": "TX",
+      "zip": "75201",
+      "lat": 32.78152,
+      "lng": -96.79917,
+      "timezone": "America/Chicago",
+      "area_codes": [
+        "214",
+        "469",
+        "972"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 103761,
+      "acs_year": 2024
+    },
+    {
+      "street": "1800 N Lamar St",
+      "city": "Dallas",
+      "state": "TX",
+      "zip": "75202",
+      "lat": 32.78245,
+      "lng": -96.80577,
+      "timezone": "America/Chicago",
+      "area_codes": [
+        "214",
+        "469",
+        "972"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 133155,
+      "acs_year": 2024
+    },
+    {
+      "street": "1201 Elm St",
+      "city": "Dallas",
+      "state": "TX",
+      "zip": "75270",
+      "lat": 32.78088,
+      "lng": -96.80219,
+      "timezone": "America/Chicago",
+      "area_codes": [
+        "214",
+        "469",
+        "972"
+      ],
+      "acs_has_income": false,
+      "acs_median_income": null,
+      "acs_year": 2024
+    },
+    {
+      "street": "723 Main St",
+      "city": "Houston",
+      "state": "TX",
+      "zip": "77002",
+      "lat": 29.75897,
+      "lng": -95.36325,
+      "timezone": "America/Chicago",
+      "area_codes": [
+        "713",
+        "281",
+        "832"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 86394,
+      "acs_year": 2024
+    },
+    {
+      "street": "201 W 8th St",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78701",
+      "lat": 30.27023,
+      "lng": -97.7435,
+      "timezone": "America/Chicago",
+      "area_codes": [
+        "512",
+        "737"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 162168,
+      "acs_year": 2024
+    },
+    {
+      "street": "225 106th Ave NE",
+      "city": "Bellevue",
+      "state": "WA",
+      "zip": "98004",
+      "lat": 47.61226,
+      "lng": -122.19895,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "425"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 182545,
+      "acs_year": 2024
+    },
+    {
+      "street": "600 Pine St",
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "98101",
+      "lat": 47.61221,
+      "lng": -122.33535,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "206"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 128882,
+      "acs_year": 2024
+    },
+    {
+      "street": "721 W Main Ave",
+      "city": "Spokane",
+      "state": "WA",
+      "zip": "99201",
+      "lat": 47.65898,
+      "lng": -117.42243,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "509"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 41171,
+      "acs_year": 2024
+    },
+    {
+      "street": "217 106th Ave NE",
+      "city": "Bellevue",
+      "state": "WA",
+      "zip": "98004",
+      "lat": 47.61219,
+      "lng": -122.19895,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "425"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 182545,
+      "acs_year": 2024
+    },
+    {
+      "street": "1501 7th Ave",
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "98101",
+      "lat": 47.61162,
+      "lng": -122.33347,
+      "timezone": "America/Los_Angeles",
+      "area_codes": [
+        "206"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 128882,
+      "acs_year": 2024
+    },
+    {
+      "street": "203 E 22nd St",
+      "city": "Cheyenne",
+      "state": "WY",
+      "zip": "82001",
+      "lat": 41.13887,
+      "lng": -104.81638,
+      "timezone": "America/Denver",
+      "area_codes": [
+        "307"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 75362,
+      "acs_year": 2024
+    },
+    {
+      "street": "409 S 4th St",
+      "city": "Laramie",
+      "state": "WY",
+      "zip": "82070",
+      "lat": 41.30989,
+      "lng": -105.59234,
+      "timezone": "America/Denver",
+      "area_codes": [
+        "307"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 69095,
+      "acs_year": 2024
+    },
+    {
+      "street": "170 N 5th St",
+      "city": "Laramie",
+      "state": "WY",
+      "zip": "82072",
+      "lat": 41.3134,
+      "lng": -105.59078,
+      "timezone": "America/Denver",
+      "area_codes": [
+        "307"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 53863,
+      "acs_year": 2024
+    },
+    {
+      "street": "2016 House Ave",
+      "city": "Cheyenne",
+      "state": "WY",
+      "zip": "82001",
+      "lat": 41.13768,
+      "lng": -104.81441,
+      "timezone": "America/Denver",
+      "area_codes": [
+        "307"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 75362,
+      "acs_year": 2024
+    },
+    {
+      "street": "1115 E Grand Ave",
+      "city": "Laramie",
+      "state": "WY",
+      "zip": "82070",
+      "lat": 41.31043,
+      "lng": -105.58281,
+      "timezone": "America/Denver",
+      "area_codes": [
+        "307"
+      ],
+      "acs_has_income": true,
+      "acs_median_income": 69095,
+      "acs_year": 2024
+    }
+  ]
+}

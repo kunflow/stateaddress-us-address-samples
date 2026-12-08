@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+120 E 6th Ave,Anchorage,AK,99501,61.21652,-149.88279,America/Anchorage,907,true,70891,2024
+603 Lacey St,Fairbanks,AK,99701,64.84142,-147.71622,America/Anchorage,907,true,75668,2024
+213 7th St,Juneau,AK,99801,58.3035,-134.41173,America/Juneau,907,true,102217,2024
+801 B St,Anchorage,AK,99501,61.21455,-149.88519,America/Anchorage,907,true,70891,2024
+901 Cushman St,Fairbanks,AK,99701,64.83948,-147.71933,America/Anchorage,907,true,75668,2024

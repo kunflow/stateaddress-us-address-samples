@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+320 SW Washington St,Portland,OR,97204,45.5196,-122.6751,America/Los_Angeles,503|971,false,,2024
+927 SW Oak St,Portland,OR,97205,45.52266,-122.68035,America/Los_Angeles,503|971,true,57288,2024
+30 NW 10th Ave,Portland,OR,97209,45.52321,-122.68105,America/Los_Angeles,503|971,true,80301,2024
+311 SW Washington St,Portland,OR,97204,45.51968,-122.67495,America/Los_Angeles,503|971,false,,2024
+711 SW 10th Ave,Portland,OR,97205,45.5199,-122.68225,America/Los_Angeles,503|971,true,57288,2024

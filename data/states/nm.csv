@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+227 Don Gaspar Ave,Santa Fe,NM,87501,35.68545,-105.93997,America/Denver,505,true,79603,2024
+534 N San Pedro St,Las Cruces,NM,88001,32.31375,-106.77632,America/Denver,575,true,33087,2024
+100 Catron St,Santa Fe,NM,87501,35.69109,-105.94054,America/Denver,505,true,79603,2024
+210 Don Gaspar Ave,Santa Fe,NM,87501,35.68635,-105.93983,America/Denver,505,true,79603,2024
+122 Grant Ave,Santa Fe,NM,87501,35.68849,-105.94067,America/Denver,505,true,79603,2024

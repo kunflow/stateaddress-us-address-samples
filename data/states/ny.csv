@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+122 Prince St,New York,NY,10012,40.72522,-73.99992,America/New_York,212|646|917,true,137106,2024
+145 6th Ave,New York,NY,10013,40.72558,-74.00408,America/New_York,212|646|917,true,161154,2024
+85 Pierrepont St,Brooklyn,NY,11201,40.69561,-73.9943,America/New_York,718|347|929,true,173136,2024
+155 W Huron St,Buffalo,NY,14201,42.88976,-78.87946,America/New_York,716,true,40512,2024
+47 W Chippewa St,Buffalo,NY,14202,42.89045,-78.8747,America/New_York,716,true,56528,2024

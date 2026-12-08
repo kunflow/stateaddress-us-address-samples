@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+203 E 22nd St,Cheyenne,WY,82001,41.13887,-104.81638,America/Denver,307,true,75362,2024
+409 S 4th St,Laramie,WY,82070,41.30989,-105.59234,America/Denver,307,true,69095,2024
+170 N 5th St,Laramie,WY,82072,41.3134,-105.59078,America/Denver,307,true,53863,2024
+2016 House Ave,Cheyenne,WY,82001,41.13768,-104.81441,America/Denver,307,true,75362,2024
+1115 E Grand Ave,Laramie,WY,82070,41.31043,-105.58281,America/Denver,307,true,69095,2024

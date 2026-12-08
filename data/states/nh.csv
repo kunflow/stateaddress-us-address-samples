@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+20 Bridge St,Manchester,NH,03101,42.99498,-71.46177,America/New_York,603,true,84434,2024
+444 Union St,Manchester,NH,03103,42.98841,-71.45748,America/New_York,603,true,73540,2024
+92 Walnut St,Manchester,NH,03104,42.99524,-71.45675,America/New_York,603,true,88897,2024
+1228 Elm St,Manchester,NH,03101,42.99569,-71.46351,America/New_York,603,true,84434,2024
+259 Manchester St,Manchester,NH,03103,42.99015,-71.45657,America/New_York,603,true,73540,2024

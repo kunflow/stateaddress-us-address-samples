@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+16 Sycamore Sq,Decatur,GA,30030,33.77443,-84.29103,America/New_York,404|470,true,126830,2024
+54 Ellis St NE,Atlanta,GA,30303,33.75846,-84.38508,America/New_York,404|470,false,,2024
+104 W Broughton St,Savannah,GA,31401,32.07934,-81.09312,America/New_York,912,true,52509,2024
+21 Sycamore Sq,Decatur,GA,30030,33.77418,-84.29089,America/New_York,404|470,true,126830,2024
+215 Courtland St NE,Atlanta,GA,30303,33.76015,-84.38412,America/New_York,404|470,false,,2024

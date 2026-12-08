@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+1555 Elm St,Dallas,TX,75201,32.78152,-96.79917,America/Chicago,214|469|972,true,103761,2024
+1800 N Lamar St,Dallas,TX,75202,32.78245,-96.80577,America/Chicago,214|469|972,true,133155,2024
+1201 Elm St,Dallas,TX,75270,32.78088,-96.80219,America/Chicago,214|469|972,false,,2024
+723 Main St,Houston,TX,77002,29.75897,-95.36325,America/Chicago,713|281|832,true,86394,2024
+201 W 8th St,Austin,TX,78701,30.27023,-97.7435,America/Chicago,512|737,true,162168,2024

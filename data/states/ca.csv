@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+254 S Broadway,Los Angeles,CA,90012,34.05158,-118.24736,America/Los_Angeles,213|323,true,66860,2024
+400 S Main St,Los Angeles,CA,90013,34.04804,-118.24718,America/Los_Angeles,213|323,true,36948,2024
+350 S Grand Ave,Los Angeles,CA,90071,34.05213,-118.25195,America/Los_Angeles,213|323,false,,2024
+725 4th Ave,San Diego,CA,92101,32.71284,-117.161,America/Los_Angeles,619|858,true,91566,2024
+500 Golden Gate Ave,San Francisco,CA,94102,37.78128,-122.41889,America/Los_Angeles,415|628,true,60431,2024

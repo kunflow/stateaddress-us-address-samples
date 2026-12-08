@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+703 Church St,Evanston,IL,60201,42.04823,-87.68094,America/Chicago,847|224,true,90545,2024
+47 Chicago Ave,Naperville,IL,60540,41.77158,-88.14777,America/Chicago,630|331,true,157102,2024
+176 N Franklin St,Chicago,IL,60606,41.88527,-87.63546,America/Chicago,312|872,true,128609,2024
+401 Michigan Ave,Chicago,IL,60611,41.88978,-87.62398,America/Chicago,312|872,true,125675,2024
+350 W Wolf Point Plz,Chicago,IL,60654,41.88806,-87.63736,America/Chicago,312|872,true,147357,2024

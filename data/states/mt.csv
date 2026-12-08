@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+611 N 31st St,Billings,MT,59101,45.78477,-108.51375,America/Denver,406,true,58598,2024
+421 W Mendenhall St,Bozeman,MT,59715,45.68036,-111.04284,America/Denver,406,true,88407,2024
+111 N Higgins Ave,Missoula,MT,59802,46.87027,-113.99525,America/Denver,406,true,67736,2024
+3 Grand Ave,Billings,MT,59101,45.78411,-108.51584,America/Denver,406,true,58598,2024
+420 W Mendenhall St,Bozeman,MT,59715,45.68024,-111.04284,America/Denver,406,true,88407,2024

@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+47 E Cleveland Ave,Newark,DE,19711,39.68595,-75.75235,America/New_York,302,true,95403,2024
+148 Academy St,Newark,DE,19716,39.68009,-75.74974,America/New_York,302,false,,2024
+406 Federal St,Dover,DE,19901,39.15739,-75.52235,America/New_York,302,true,66388,2024
+115 W Loockerman St,Dover,DE,19904,39.15788,-75.52596,America/New_York,302,true,66908,2024
+55 E Cleveland Ave,Newark,DE,19711,39.68599,-75.752,America/New_York,302,true,95403,2024

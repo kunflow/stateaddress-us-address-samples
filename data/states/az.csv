@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+208 E Monroe St,Phoenix,AZ,85004,33.45043,-112.07111,America/Phoenix,602|480|623,true,73750,2024
+777 S College Ave,Tempe,AZ,85281,33.42228,-111.93488,America/Phoenix,480,true,64538,2024
+150 N Stone Ave,Tucson,AZ,85701,32.22358,-110.97143,America/Phoenix,520,true,51794,2024
+125 E Adams St,Phoenix,AZ,85004,33.44927,-112.07219,America/Phoenix,602|480|623,true,73750,2024
+502 S College Ave,Tempe,AZ,85281,33.42535,-111.93503,America/Phoenix,480,true,64538,2024

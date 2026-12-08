@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+225 106th Ave NE,Bellevue,WA,98004,47.61226,-122.19895,America/Los_Angeles,425,true,182545,2024
+600 Pine St,Seattle,WA,98101,47.61221,-122.33535,America/Los_Angeles,206,true,128882,2024
+721 W Main Ave,Spokane,WA,99201,47.65898,-117.42243,America/Los_Angeles,509,true,41171,2024
+217 106th Ave NE,Bellevue,WA,98004,47.61219,-122.19895,America/Los_Angeles,425,true,182545,2024
+1501 7th Ave,Seattle,WA,98101,47.61162,-122.33347,America/Los_Angeles,206,true,128882,2024

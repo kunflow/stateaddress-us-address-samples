@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+491 N 15th St,Boise,ID,83702,43.62279,-116.20894,America/Boise,208|986,true,85733,2024
+1008 W Franklin St,Boise,ID,83702,43.62153,-116.20153,America/Boise,208|986,true,85733,2024
+103 N 8th St,Boise,ID,83702,43.61572,-116.20349,America/Boise,208|986,true,85733,2024
+482 N 15th St,Boise,ID,83702,43.62267,-116.20886,America/Boise,208|986,true,85733,2024
+1014 W Franklin St,Boise,ID,83702,43.62156,-116.20159,America/Boise,208|986,true,85733,2024

@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+101 E Central Blvd,Orlando,FL,32801,28.54221,-81.3774,America/New_York,407|689,true,80871,2024
+29 SW 8th Ave,Miami,FL,33130,25.77341,-80.20763,America/New_York,305|786,true,61009,2024
+799 Brickell Plz,Miami,FL,33131,25.76647,-80.19195,America/New_York,305|786,true,144138,2024
+306 Jackson St,Tampa,FL,33602,27.94701,-82.45752,America/New_York,813|656,true,97320,2024
+151 E Washington St,Orlando,FL,32801,28.54366,-81.37644,America/New_York,407|689,true,80871,2024

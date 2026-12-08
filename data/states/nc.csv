@@ -1,0 +1,6 @@
+street,city,state,zip,lat,lng,timezone,area_codes,acs_has_income,acs_median_income,acs_year
+214 E Martin St,Raleigh,NC,27601,35.77675,-78.63612,America/New_York,919|984,true,71350,2024
+201 Foster St,Durham,NC,27701,35.99701,-78.90176,America/New_York,919|984,true,69740,2024
+210 E Trade St,Charlotte,NC,28202,35.22608,-80.84188,America/New_York,704|980,true,105889,2024
+201 S College St,Charlotte,NC,28244,35.22539,-80.8431,America/New_York,704|980,false,,2024
+127 N Tryon St,Charlotte,NC,28246,35.22747,-80.8428,America/New_York,704|980,false,,2024
